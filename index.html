@@ -114,6 +114,12 @@
             border: 1px solid #ddd;
             border-radius: 4px;
         }
+        /* Figure 6(b) occupies the right half of the 4000 × 1300 figure. */
+        .pub-thumb .figure-6b {
+            aspect-ratio: 20 / 13;
+            object-fit: cover;
+            object-position: right;
+        }
         .pub-text {
             flex: 1;
             min-width: 250px;
@@ -194,7 +200,7 @@
     <h2>Publications</h2>
     <div class="pub-item">
         <div class="pub-thumb">
-            <img src="imgs/shannons_ruler.png" alt="Shannon's ruler comparing the Structance of natural languages and code">
+            <img class="figure-6b" src="imgs/shannons_ruler_fig6.png" alt="Figure 6(b): MLP, ConvNet and ViT compared on images with task and random labels">
         </div>
         <div class="pub-text">
             <div class="pub-title">Shannon's Ruler: Measuring Learnable Structure in Data</div>
@@ -278,7 +284,7 @@
     <h2>论文发表</h2>
     <div class="pub-item">
         <div class="pub-thumb">
-            <img src="imgs/shannons_ruler.png" alt="香农标尺对比自然语言和代码的可学习结构">
+            <img class="figure-6b" src="imgs/shannons_ruler_fig6.png" alt="图 6(b)：对比 MLP、ConvNet 和 ViT 在真实标签与随机标签下的图像学习表现">
         </div>
         <div class="pub-text">
             <div class="pub-title">Shannon's Ruler: Measuring Learnable Structure in Data</div>
